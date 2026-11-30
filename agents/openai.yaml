@@ -1,4 +1,4 @@
 interface:
   display_name: "arXiv 源码直译与中文 PDF 编译"
-  short_description: "下载 arXiv 原版 PDF 和完整 LaTeX 源码，直接翻译并编译中文 PDF，附术语与排版记录"
+  short_description: "将论文编译为中文 PDF，默认保留关键术语原文并附中文译名，可指定全文中文"
   default_prompt: '用 $arxiv2zh 处理这条 arXiv 论文链接，归档原版 PDF 和完整 LaTeX 源码，直接翻译并编译中文 PDF，完成校对与翻译记录。'
